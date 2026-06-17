@@ -36,9 +36,18 @@ jobs:
           nix build --accept-flake-config -o result
           ls -R result
 
+      - name: 🏷️  Save versioned copy
+        run: |
+          mkdir -p versions
+          VERSION="git-$(git rev-parse --short HEAD)"
+          cp result/resume.pdf "versions/resume-${VERSION}.pdf"
+          echo "✅ Created versions/resume-${VERSION}.pdf"
+
       - name: 📦 Upload artifact
         uses: actions/upload-artifact@v4
         with:
           name: resume-pdf
-          path: result/*.pdf
+          path: |
+            result/*.pdf
+            versions/*.pdf
           if-no-files-found: error

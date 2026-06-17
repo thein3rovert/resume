@@ -19,11 +19,11 @@ release VERSION:
 
 # Copy versioned PDF to fileshare (defaults to latest version)
 share VERSION="v1":
-    @if [ -f resume-{{VERSION}}.pdf ]; then \
-        sudo cp resume-{{VERSION}}.pdf /var/lib/filebrowser/files/Resources/Personal/; \
+    @if [ -f versions/resume-{{VERSION}}.pdf ]; then \
+        sudo cp versions/resume-{{VERSION}}.pdf /var/lib/filebrowser/files/Resources/Personal/; \
         echo "✅ Copied resume-{{VERSION}}.pdf to fileshare"; \
     else \
-        echo "Error: resume-{{VERSION}}.pdf not found. Run 'just save-version {{VERSION}}' first."; \
+        echo "Error: versions/resume-{{VERSION}}.pdf not found. Run 'just save-version {{VERSION}}' first."; \
     fi
 
 # Build, save version, and push to fileshare

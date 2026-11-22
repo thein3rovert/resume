@@ -87,25 +87,11 @@ system administration, CI/CD and DevOps practices.
   \resumeItem{\textbf{Certifications}: Microsoft Azure Fundamentals (AZ-900), Azure Administrator (AZ-104) course certificates}
 \resumeSubHeadingListEnd
 
-\section{Projects}
-\resumeSubHeadingListStart
-  \resumeSubheading
-    {\href{https://github.com/thein3rovert/nixos-config}{Homelab}}{June 2024 -- Present}
-    {Hybrid Infrastructure Lab}{NixOS, Proxmox, Podman, k3s, Tailscale, Terraform}
-  \resumeItem{\textbullet\ Architected an 11-node hybrid infrastructure spanning bare-metal, Proxmox VMs/LXCs, Incus containers, and Hetzner cloud VPS, all declaratively managed via NixOS flakes.}
-  \resumeItem{\textbullet\ Deployed 15+ self-hosted services (Forgejo, Garage S3, Vault, Traefik, Linkding, Uptime Kuma) behind Tailscale mesh VPN with Traefik reverse proxy and Let's Encrypt TLS.}
-  \resumeItem{\textbullet\ Integrated Grafana + Prometheus + Uptime Kuma, achieving >99\% uptime for 15+ apps across bare-metal and cloud hosts.}
-  \resumeItem{\textbullet\ Built CI/CD pipelines with self-hosted Forgejo and GitHub Actions runners, cutting manual deployments from >30min to <5min across the fleet.}
-  \resumeItem{\textbullet\ Built HA Kubernetes cluster (k3s, 3 control-plane nodes) with Longhorn distributed storage and ArgoCD GitOps for declarative app deployment.}
-  \resumeItem{\textbullet\ Implemented full IaC pipeline: Terraform provisions Proxmox/Incus resources, Colmena deploys NixOS hosts, Ansible bootstraps non-NixOS VMs, all tracked in a single monorepo.}
-  \resumeItem{\textbullet\ Automated NFS and Garage S3 backups with point-in-time snapshots, retaining 30-day retention for critical data and Terraform state.}
-\resumeSubHeadingListEnd
-
 \section{Work Experience}
 \resumeSubHeadingListStart
   \resumeSubheading
     {Placement Student --- Network Automation \& Platform Engineering}{July 2025 -- Present}
-    {Elanco}{London, United Kingdom}
+    {\textcolor{NavyBlue}{Elanco}}{London, United Kingdom}
   \resumeItem{\textbf{Network Infrastructure Automation} \textit{\textperiodcentered\ ServiceNow \textperiodcentered\ Cisco Workflows \textperiodcentered\ Infoblox \textperiodcentered\ Ansible \textperiodcentered\ Python \textperiodcentered\ SolarWinds}}
   \resumeItem{\textbullet\ Delivered 13+ production automations for core network services, cutting request fulfilment from up to five days to approximately two minutes. Connected ServiceNow, Cisco Workflows, Infoblox and Ansible so each request runs from submission to completion with no manual handling.}
   \resumeItem{\textbullet\ Automated end-to-end change management in ServiceNow, with 90\% of customer requests now progressing from approval through implementation to closure with no manual intervention. Built in approval controls, standard change templates and automated failure handling to keep every change audit-compliant.}
@@ -123,16 +109,30 @@ system administration, CI/CD and DevOps practices.
   \resumeItem{\textbullet\ Designed and built a secure REST API with OAuth2 authentication and a dedicated data contract, released to production and consumed by ServiceNow to access product team data without duplicating load on the platform.}
   \resumeSubheading
     {Child Workforce IT Tutor}{Oct. 2024 -- Present}
-    {ComputerXplorers Middlesex}{Middlesex}
+    {\textcolor{NavyBlue}{ComputerXplorers Middlesex}}{Middlesex}
   \resumeItem{\textbullet\ Delivered age-appropriate IT lessons in coding, robotics and digital literacy to children aged 3--9 across multiple schools.}
   \resumeItem{\textbullet\ Adapted lessons for mixed-ability classrooms, ensuring students of every skill level could follow and succeed.}
   \resumeItem{\textbullet\ Broke complex computing concepts into simple, engaging steps that built early technical confidence in young learners.}
   \resumeSubheading
     {Crew Member}{April 2023 -- Present}
-    {McDonald's}{Tooley Street, London}
+    {\textcolor{NavyBlue}{McDonald's}}{Tooley Street, London}
   \resumeItem{\textbullet\ Resolved customer issues quickly in a fast-paced, high-pressure environment, keeping service quality high during peak hours.}
   \resumeItem{\textbullet\ Balanced order handling, food preparation and workspace standards against tight deadlines at rush periods.}
   \resumeItem{\textbullet\ Communicated clearly with team members and customers to keep operations running smoothly under pressure.}
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {\href{https://github.com/thein3rovert/nixos-config}{Homelab}}{June 2024 -- Present}
+    {Hybrid Infrastructure Lab}{NixOS, Proxmox, Podman, k3s, Tailscale, Terraform}
+  \resumeItem{\textbullet\ Architected an 11-node hybrid infrastructure spanning bare-metal, Proxmox VMs/LXCs, Incus containers, and Hetzner cloud VPS, all declaratively managed via NixOS flakes.}
+  \resumeItem{\textbullet\ Deployed 15+ self-hosted services (Forgejo, Garage S3, Vault, Traefik, Linkding, Uptime Kuma) behind Tailscale mesh VPN with Traefik reverse proxy and Let's Encrypt TLS.}
+  \resumeItem{\textbullet\ Integrated Grafana + Prometheus + Uptime Kuma, achieving >99\% uptime for 15+ apps across bare-metal and cloud hosts.}
+  \resumeItem{\textbullet\ Built CI/CD pipelines with self-hosted Forgejo and GitHub Actions runners, cutting manual deployments from >30min to <5min across the fleet.}
+  \resumeItem{\textbullet\ Built HA Kubernetes cluster (k3s, 3 control-plane nodes) with Longhorn distributed storage and ArgoCD GitOps for declarative app deployment.}
+  \resumeItem{\textbullet\ Implemented full IaC pipeline: Terraform provisions Proxmox/Incus resources, Colmena deploys NixOS hosts, Ansible bootstraps non-NixOS VMs, all tracked in a single monorepo.}
+  \resumeItem{\textbullet\ Automated NFS and Garage S3 backups with point-in-time snapshots, retaining 30-day retention for critical data and Terraform state.}
 \resumeSubHeadingListEnd
 
 \section{Education}
@@ -140,8 +140,6 @@ system administration, CI/CD and DevOps practices.
   \resumeSubheading
     {Brunel University}{London, Uxbridge}
     {BSc (Hons) Computer Science}{Mar. 2023 -- Ongoing}
-  \resumeItem{\textbullet\ Year Two Modules: Software Development and Management, Usability Engineering, Algorithms and their Applications, Networks and Operating Systems.}
-  \resumeItem{\textbullet\ Year One Modules: Information Systems and Organisations (A), Introductory Programming (B), Data and Information (A), Logic and Computation (C), Group Project (A)}
   \resumeSubheading
     {Brunel Pathway College}{London, Uxbridge}
     {Foundation in Computer Science}{Jan. 2023 -- Dec. 2023}

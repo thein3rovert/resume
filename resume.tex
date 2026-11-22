@@ -7,14 +7,14 @@
 \usepackage[usenames,dvipsnames]{color}
 \usepackage{verbatim}
 \usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
+\usepackage[colorlinks=true,urlcolor=NavyBlue]{hyperref}
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \input{glyphtounicode}
 
-% Font options
-\usepackage{sourcesanspro}
+% Serif body font (Computer Modern, like the reference style)
+\usepackage{lmodern}
 
 \pagestyle{fancy}
 \fancyhf{}
@@ -30,11 +30,10 @@
 
 \urlstyle{same}
 \raggedbottom
-\raggedright
 \setlength{\tabcolsep}{0in}
 
-% Section formatting
-\titleformat{\section}{\Large\bfseries\scshape\raggedright}{}{0em}{}[\titlerule]
+% Section formatting (blue small-caps headers, black rule)
+\titleformat{\section}{\Large\bfseries\scshape\raggedright\color{NavyBlue}}{}{0em}{}[\titlerule]
 
 % Ensure PDF is machine readable
 \pdfgentounicode=1
@@ -60,12 +59,13 @@
 \begin{document}
 
 \begin{center}
-  \textbf{\Huge Samad Olaibi} \\
+  {\color{NavyBlue}\textbf{\Huge Samad Olaibi}} \\
   \small London $|$
   \href{mailto:danielolaibi@gmail.com}{danielolaibi@gmail.com} $|$
   +447930166090 $|$
   \href{https://www.linkedin.com/in/samadolaibi}{linkedin.com/in/samadolaibi} $|$
-  \href{https://github.com/thein3rovert}{github.com/thein3rovert}
+  \href{https://github.com/thein3rovert}{github.com/thein3rovert} \\
+  \textcolor{NavyBlue}{\textbf{Infrastructure/Platform Engineer | Network Automation, Terraform, Ansible, Azure}}
 \end{center}
 
 \section{Summary}
